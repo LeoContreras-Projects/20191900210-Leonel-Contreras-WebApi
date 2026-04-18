@@ -1,0 +1,6 @@
+@_20191900210_Leonel_Contreras_WebApi_HostAddress = http://localhost:5041
+
+GET {{_20191900210_Leonel_Contreras_WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
